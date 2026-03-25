@@ -5,7 +5,10 @@ A photo sharing app like Instagram. It has two parts:
 - **Backend** (`backend`) — API server built with NestJS and PostgreSQL
 - **Frontend** (`frontend`) — Web app built with React and Vite
 
-## What You Need
+More detailed documentation and setup can be found in respective folders' Readme file.
+
+  
+What You Need
 
 - Node.js 20 or newer
 - Docker (for the database)
@@ -22,7 +25,7 @@ cd backend
 docker compose up -d --build
 ```
 
-This starts a PostgreSQL database on port 5432 and the backend server on port 3000. The API runs at **http://localhost:3000** by default.
+This starts a PostgreSQL database on port 5432 and the backend server on port 3000. The API runs at **[http://localhost:3000](http://localhost:3000)** by default.
 
 ### 2. Setup the Frontend
 
@@ -47,7 +50,7 @@ Start the app:
 npm run dev
 ```
 
-The app runs at **http://localhost:5173**.
+The app runs at **[http://localhost:5173](http://localhost:5173)**.
 
 ## Features
 
@@ -61,7 +64,10 @@ The app runs at **http://localhost:5173**.
 
 The backend has two main routes:
 
-| Method | Route | What it does |
-|--------|-------|-------------|
-| POST | /uploads | Upload a new post with images |
-| GET | /posts | Get all posts (with pagination and tag filter) |
+
+| Method | Route    | What it does                                   |
+| ------ | -------- | ---------------------------------------------- |
+| POST   | /uploads | Upload a new post with images                  |
+| GET    | /posts   | Get all posts (with pagination and tag filter) |
+
+
